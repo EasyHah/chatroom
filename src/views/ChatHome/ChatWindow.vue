@@ -135,11 +135,11 @@
 </template>
 
 <script>
-import { animation } from "@/util/util";
+import { animation } from "@/utils/common";
 import { getChatMsg } from "@/api/getData";
 
-import HeadPortrait from "@/components/HeadPortrait";
-import Emoji from "@/components/Emoji";
+import HeadPortrait from "@/components/Avatar.vue";
+import Emoji from "@/components/Emoji.vue";
 import FileCard from "@/components/FileCard.vue";
 import axios from 'axios';
 

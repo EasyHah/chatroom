@@ -45,7 +45,7 @@
 
 <script>
 import PersonCard from "@/components/PersonCard.vue";  // 导入显示好友信息的组件
-import ChatWindow from "./chatwindow.vue";  // 导入聊天窗口组件
+import ChatWindow from "./ChatWindow.vue";  // 导入聊天窗口组件
 
 import { getFriend } from "@/api/getData";  // 导入获取好友数据的 API 调用
 export default {

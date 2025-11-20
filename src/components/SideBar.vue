@@ -1,6 +1,6 @@
 <template>
-  <div class="nav">
-    <div class="nav-menu-wrapper">
+  <div class="sidebar">
+    <div class="sidebar-menu-wrapper">
       <ul class="menu-list">
         <li
           v-for="(item, index) in menuList"
@@ -14,17 +14,17 @@
       </ul>
     </div>
     <div class="own-pic">
-        <HeadPortrait :imgUrl="imgUrl"></HeadPortrait>
+        <Avatar :imgUrl="imgUrl"></Avatar>
     </div>
   </div>
 </template>
 
 <script>
-import HeadPortrait from "./HeadPortrait.vue";
+import Avatar from "@/components/Avatar.vue";
 
 export default {
   components: {
-    HeadPortrait,
+    Avatar,
   },
   data() {
     return {
@@ -72,12 +72,12 @@ export default {
 </script>
 
 <style lang="scss" scoped>
-.nav {
+.sidebar {
   width: 100%;
   height: 90vh;
   position: relative;
   border-radius: 20px 0 0 20px;
-  .nav-menu-wrapper {
+  .sidebar-menu-wrapper {
     position: absolute;
     top: 40%;
     transform: translate(0, -50%);

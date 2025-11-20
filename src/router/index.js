@@ -1,10 +1,9 @@
 import VueRouter from 'vue-router'
  
-import ChatHome from '../view/pages/chatHome/index.vue'
-import Video from '../view/pages/video.vue'
-import Lingting from '../view/pages/lingting.vue'
-import Setting from '../view/pages/setting.vue'
-import ChatWindow from '../view/pages/chatHome/chatwindow.vue'
+import ChatHome from '@/views/ChatHome/index.vue'
+import Video from '@/views/Video.vue'
+import Listening from '@/views/Listening.vue'
+import Setting from '@/views/Setting.vue'
  
 export default new VueRouter({
     routes: [
@@ -23,9 +22,9 @@ export default new VueRouter({
             component: Video
         }, 
         {
-            path: "/Lingting",
-            name: "Lingting",
-            component: Lingting
+            path: "/Listening",
+            name: "Listening",
+            component: Listening
         },   
         {
             path: "/Setting",
