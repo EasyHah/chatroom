@@ -2,7 +2,7 @@
   <div class="home">
     <el-container height="100%">
       <el-aside width="100px">
-        <Nav></Nav>
+        <SideBar></SideBar>
       </el-aside>
       <el-main>
         <router-view></router-view>
@@ -12,11 +12,11 @@
 </template>
 
 <script>
-import Nav from "../components/Nav.vue";
+import SideBar from "@/components/SideBar.vue";
 export default {
-  name: "App",
+  name: "Home",
   components: {
-    Nav,
+    SideBar,
   },
 };
 </script>

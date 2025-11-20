@@ -12,7 +12,7 @@
 </template>
 
 <script>
-import HeadPortrait from "./HeadPortrait.vue";
+import Avatar from "./Avatar.vue";
 
 export default {
   props: {
@@ -25,7 +25,7 @@ export default {
     }
   },
   components: {
-    HeadPortrait,
+    HeadPortrait: Avatar,
   },
   data() {
     return {
